@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asim Munir: Power, Politics & Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Mono:wght@400&family=Lora:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ─── VARIABLES ─── */
+:root {
+  --white:   #ffffff;
+  --off:     #f7f6f4;
+  --border:  #e2e2e2;
+  --maroon:  #620d3c;
+  --yellow:  #F1C222;
+  --text:    #181818;
+  --mid:     #555555;
+  --light:   #888888;
+  --n-self:  #620d3c;
+  --n-mil:   #1e3a8a;
+  --n-ally:  #14532d;
+  --n-adv:   #7c2d12;
+  --n-india: #991b1b;
+  --n-intl:  #4c1d95;
+  --n-cont:  #78350f;
+  --fd: 'Cormorant Garamond', Georgia, serif;
+  --fb: 'Lora', Georgia, serif;
+  --fu: 'IBM Plex Sans', system-ui, sans-serif;
+  --fm: 'IBM Plex Mono', monospace;
+}
+
+html { scroll-behavior: smooth; font-size: 16px; }
+body { background: var(--white); color: var(--text); font-family: var(--fb); line-height: 1.7; overflow-x: hidden; }
+
+/* ─── BRAND BAR ─── */
+.brand-bar {
+  background: var(--maroon);
+  color: rgba(255,255,255,.6);
+  font-family: var(--fu);
+  font-size: 10px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 6px 1rem;
+}
+.brand-bar strong { color: var(--yellow); }
+
+/* ─── NAV ─── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 6px rgba(0,0,0,.06);
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto;
+  padding: 0 2rem;
+  display: flex; align-items: center; height: 52px; gap: 2rem;
+}
+.nav-title {
+  font-family: var(--fd);
+  font-size: 16px;
+  color: var(--maroon);
+  flex-shrink: 0;
+}
+.nav-title em { font-style: italic; color: var(--mid); }
+.nav-links { display: flex; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-a {
+  font-family: var(--fu);
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--light);
+  text-decoration: none;
+  padding: 0 14px;
+  white-space: nowrap;
+  transition: color .18s;
+  border-left: 1px solid var(--border);
+}
+.nav-a:hover, .nav-a.active { color: var(--maroon); }
+.nav-ref {
+  font-family: var(--fm);
+  font-size: 9px;
+  color: var(--light);
+  border-left: 1px solid var(--border);
+  padding-left: 1rem;
+  white-space: nowrap;
+}
+
+/* ─── SHARED SECTION STYLES ─── */
+.section { padding: 72px 0; }
+.section.alt { background: var(--off); }
+.inner { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+.kicker {
+  font-family: var(--fu);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: .4rem;
+}
+.section-title {
+  font-family: var(--fd);
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: .5rem;
+}
+.section-title em { font-style: italic; color: var(--maroon); }
+.section-sub {
+  font-family: var(--fu);
+  font-size: 14px;
+  color: var(--light);
+  max-width: 540px;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+.rule { width: 36px; height: 2px; background: var(--yellow); margin: .75rem 0 1.5rem; }
+
+/* ─── HERO ─── */
+#hero {
+  background: var(--maroon);
+  min-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 2rem 60px;
+}
+.hero-inner { max-width: 1200px; margin: 0 auto; width: 100%; }
+.hero-tag {
+  font-family: var(--fu);
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.5);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+.hero-tag::before { content: ''; width: 24px; height: 1px; background: var(--yellow); }
+.hero-h1 {
+  font-family: var(--fd);
+  font-size: clamp(36px, 6vw, 82px);
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.05;
+  margin-bottom: .35rem;
+}
+.hero-h1 em { font-style: italic; color: var(--yellow); }
+.hero-sub {
+  font-family: var(--fd);
+  font-size: clamp(16px, 2vw, 23px);
+  color: rgba(255,255,255,.45);
+  font-style: italic;
+  margin-bottom: 1.75rem;
+}
+.hero-lede {
+  font-family: var(--fu);
+  font-size: 13.5px;
+  color: rgba(255,255,255,.5);
+  max-width: 460px;
+  line-height: 1.75;
+  margin-bottom: 2.5rem;
+  border-left: 2px solid var(--yellow);
+  padding-left: 1rem;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  max-width: 780px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.08);
+}
+.hstat { background: rgba(0,0,0,.18); padding: 1.25rem 1rem; }
+.hstat-n {
+  font-family: var(--fd);
+  font-size: 30px;
+  color: var(--yellow);
+  line-height: 1;
+  font-weight: 600;
+}
+.hstat-l {
+  font-family: var(--fu);
+  font-size: 10px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,.38);
+  margin-top: .3rem;
+  line-height: 1.4;
+}
+
+/* ─── BUTTONS ─── */
+.btn-filter {
+  font-family: var(--fu);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--mid);
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all .15s;
+  white-space: nowrap;
+}
+.btn-filter:hover { background: var(--off); color: var(--text); }
+.btn-filter.active { background: var(--maroon); color: #fff; border-color: var(--maroon); }
+.filters { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.75rem; }
+
+/* ─── NETWORK ─── */
+#net-svg {
+  width: 100%;
+  height: 560px;
+  display: block;
+  background: #fff;
+  border: 1px solid var(--border);
+}
+#net-legend { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: .75rem; }
+.leg { display: flex; align-items: center; gap: .4rem; font-family: var(--fu); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--mid); }
+.leg-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.net-hint { font-family: var(--fm); font-size: 9px; color: var(--light); margin-top: .4rem; }
+
+#net-tt {
+  position: fixed; z-index: 200; display: none;
+  max-width: 270px;
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: .85rem 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,.1);
+  pointer-events: none;
+}
+.tt-cat { font-family: var(--fu); font-size: 9px; letter-spacing: .14em; text-transform: uppercase; margin-bottom: .2rem; }
+.tt-name { font-family: var(--fd); font-size: 18px; color: var(--text); margin-bottom: .5rem; line-height: 1.2; }
+.tt-line { height: 1px; background: var(--border); margin: .4rem 0; }
+.tt-facts { list-style: none; }
+.tt-facts li { font-family: var(--fu); font-size: 11px; color: var(--mid); padding: .2rem 0 .2rem .7rem; position: relative; line-height: 1.5; }
+.tt-facts li::before { content: '–'; position: absolute; left: 0; color: var(--light); }
+
+/* ─── TIMELINE ─── */
+.tl-scroll {
+  overflow-x: auto;
+  padding: 0 0 1.25rem;
+  cursor: grab;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.tl-scroll:active { cursor: grabbing; }
+.tl-scroll::-webkit-scrollbar { height: 3px; }
+.tl-scroll::-webkit-scrollbar-thumb { background: var(--border); }
+
+.tl-track {
+  width: 1700px;
+  height: 460px;
+  position: relative;
+}
+
+/* Phase bands */
+.tl-band {
+  position: absolute; top: 0; bottom: 0;
+  display: flex; flex-direction: column;
+  justify-content: flex-end; padding-bottom: 12px;
+}
+.tl-band-label {
+  font-family: var(--fu); font-size: 9px;
+  letter-spacing: .1em; text-transform: uppercase;
+  color: var(--light); padding: 0 10px;
+}
+
+/* Axis */
+.tl-axis {
+  position: absolute; left: 0; right: 0;
+  height: 1px; background: var(--border); top: 220px;
+}
+.tl-year {
+  position: absolute; top: 220px;
+  font-family: var(--fm); font-size: 9px;
+  color: var(--light); transform: translateY(-18px);
+}
+
+/* Events */
+.tl-ev {
+  position: absolute;
+  width: 172px;
+  transform: translateX(-86px);
+}
+.tl-ev.above .tl-card { bottom: calc(100% + 8px); }
+.tl-ev.below .tl-card { top: calc(100% + 8px); }
+.tl-stem {
+  position: absolute; left: 50%;
+  width: 1px; background: var(--border);
+  transform: translateX(-50%);
+}
+.tl-ev.above .tl-stem { bottom: 100%; height: 8px; }
+.tl-ev.below .tl-stem { top: 100%; height: 8px; }
+.tl-dot {
+  position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%,-50%);
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: #fff;
+  z-index: 10;
+  transition: transform .15s;
+}
+.tl-ev:hover .tl-dot { transform: translate(-50%,-50%) scale(1.4); }
+.tl-card {
+  position: absolute; left: 50%;
+  transform: translateX(-50%);
+  width: 172px;
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: .65rem .85rem;
+  cursor: pointer;
+  transition: box-shadow .15s, transform .15s;
+}
+.tl-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.1);
+  transform: translateX(-50%) translateY(-2px);
+}
+.tl-card.hidden { opacity: .12; pointer-events: none; }
+.tc-date { font-family: var(--fm); font-size: 9px; color: var(--light); margin-bottom: .2rem; }
+.tc-title { font-family: var(--fu); font-size: 11.5px; font-weight: 500; color: var(--text); line-height: 1.35; margin-bottom: .3rem; }
+.tc-badge {
+  font-family: var(--fu); font-size: 8px;
+  letter-spacing: .06em; text-transform: uppercase;
+  padding: 2px 6px; border: 1px solid; display: inline-block;
+}
+.tc-hint { font-family: var(--fm); font-size: 8px; color: var(--light); margin-top: .3rem; }
+
+/* Category colours — used for dot border, date text, badge text+border */
+.c-mil  .tl-dot { border-color: var(--n-mil); }  .c-mil  .tc-date, .c-mil  .tc-badge { color: var(--n-mil); }  .c-mil  .tc-badge { border-color: var(--n-mil); background: rgba(30,58,138,.05); }
+.c-int  .tl-dot { border-color: #92400e; }        .c-int  .tc-date, .c-int  .tc-badge { color: #92400e; }     .c-int  .tc-badge { border-color: #92400e; background: rgba(146,64,14,.05); }
+.c-pol  .tl-dot { border-color: var(--maroon); }  .c-pol  .tc-date, .c-pol  .tc-badge { color: var(--maroon); }.c-pol  .tc-badge { border-color: var(--maroon); background: rgba(98,13,60,.05); }
+.c-eco  .tl-dot { border-color: var(--n-ally); }  .c-eco  .tc-date, .c-eco  .tc-badge { color: var(--n-ally); }.c-eco  .tc-badge { border-color: var(--n-ally); background: rgba(20,83,45,.05); }
+.c-cri  .tl-dot { border-color: var(--n-adv); }   .c-cri  .tc-date, .c-cri  .tc-badge { color: var(--n-adv); } .c-cri  .tc-badge { border-color: var(--n-adv); background: rgba(124,45,18,.05); }
+.c-leg  .tl-dot { border-color: var(--n-cont); }  .c-leg  .tc-date, .c-leg  .tc-badge { color: var(--n-cont); }.c-leg  .tc-badge { border-color: var(--n-cont); background: rgba(120,53,15,.05); }
+.c-dip  .tl-dot { border-color: var(--n-intl); }  .c-dip  .tc-date, .c-dip  .tc-badge { color: var(--n-intl); }.c-dip  .tc-badge { border-color: var(--n-intl); background: rgba(76,29,149,.05); }
+
+#tl-arrows { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+
+/* ─── EVENT MODAL ─── */
+#modal {
+  position: fixed; inset: 0; z-index: 300;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(0,0,0,.35);
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s;
+}
+#modal.open { opacity: 1; pointer-events: all; }
+.modal-card {
+  background: #fff;
+  max-width: 620px; width: 92%;
+  max-height: 80vh; overflow-y: auto;
+  padding: 2rem 2.5rem;
+  position: relative;
+  box-shadow: 0 16px 60px rgba(0,0,0,.15);
+}
+.m-close { position: absolute; top: 1rem; right: 1.25rem; background: none; border: none; font-size: 22px; cursor: pointer; color: var(--light); }
+.m-cat { font-family: var(--fu); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; margin-bottom: .2rem; }
+.m-date { font-family: var(--fm); font-size: 10px; color: var(--light); margin-bottom: .2rem; }
+.m-title { font-family: var(--fd); font-size: 28px; color: var(--text); line-height: 1.15; margin-bottom: .4rem; }
+.m-rule { width: 32px; height: 2px; background: var(--yellow); margin: .65rem 0; }
+.m-desc { font-family: var(--fb); font-size: 14px; color: var(--mid); line-height: 1.78; margin-bottom: 1rem; }
+.m-sig {
+  background: var(--off);
+  border-left: 3px solid var(--maroon);
+  padding: .75rem 1rem;
+  font-family: var(--fu); font-size: 12px;
+  color: var(--mid); line-height: 1.7;
+  margin-bottom: 1rem;
+}
+.m-sig::before { display: block; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: var(--maroon); margin-bottom: .25rem; content: 'Strategic Significance'; }
+.m-src { font-family: var(--fm); font-size: 9.5px; color: var(--light); line-height: 1.7; border-top: 1px solid var(--border); padding-top: .7rem; }
+.m-src::before { display: block; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; color: var(--light); margin-bottom: .25rem; content: 'Sources'; }
+
+/* ─── ARCHITECTURE ─── */
+.arch-grid { display: grid; grid-template-columns: 1fr 320px; gap: 2.5rem; align-items: start; }
+.arch-svg-wrap { background: #fff; border: 1px solid var(--border); padding: 1.5rem; overflow: auto; }
+.arch-svg-wrap svg { width: 100%; height: auto; display: block; }
+.arch-panel { background: #fff; border: 1px solid var(--border); padding: 1.5rem; position: sticky; top: 62px; }
+.ap-empty { font-family: var(--fu); font-size: 13px; color: var(--light); text-align: center; padding: 2.5rem .5rem; line-height: 1.65; }
+.ap-cat { font-family: var(--fu); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--maroon); margin-bottom: .25rem; }
+.ap-name { font-family: var(--fd); font-size: 22px; color: var(--text); margin-bottom: .15rem; line-height: 1.2; }
+.ap-sub { font-family: var(--fu); font-size: 11px; color: var(--light); margin-bottom: .6rem; }
+.ap-rule { width: 28px; height: 2px; background: var(--yellow); margin: .6rem 0; }
+.ap-meter-row { display: flex; justify-content: space-between; font-family: var(--fu); font-size: 9px; letter-spacing: .06em; text-transform: uppercase; color: var(--light); margin-bottom: .3rem; }
+.ap-bar { height: 3px; background: var(--off); border-radius: 1px; overflow: hidden; margin-bottom: 1rem; }
+.ap-fill { height: 100%; background: var(--maroon); border-radius: 1px; transition: width .8s ease; }
+.ap-facts { list-style: none; margin-bottom: .75rem; }
+.ap-facts li { font-family: var(--fu); font-size: 11.5px; color: var(--mid); padding: .35rem 0; border-bottom: 1px solid var(--border); line-height: 1.5; display: flex; gap: .4rem; }
+.ap-facts li::before { content: '→'; color: var(--maroon); opacity: .5; flex-shrink: 0; }
+.ap-note { font-family: var(--fm); font-size: 9.5px; color: var(--light); background: var(--off); padding: .5rem .65rem; border: 1px solid var(--border); line-height: 1.6; }
+.an-wrap { cursor: pointer; }
+.an-wrap .ar { transition: fill .14s; }
+.an-wrap:hover .ar { fill: var(--yellow) !important; }
+.an-wrap:hover .at { fill: #111 !important; font-weight: 600; }
+.an-wrap.sel .ar { fill: var(--maroon) !important; }
+.an-wrap.sel .at { fill: #fff !important; }
+
+/* ─── MOMENTS ─── */
+.moments-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.25rem; margin-top: 2rem; }
+.moment {
+  background: #fff;
+  border: 1px solid var(--border);
+  padding: 1.4rem 1.2rem;
+  cursor: pointer;
+  transition: box-shadow .15s, border-color .15s;
+  position: relative; overflow: hidden;
+}
+.moment:hover { box-shadow: 0 4px 20px rgba(0,0,0,.08); border-color: #ccc; }
+.moment::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--yellow); transform: scaleX(0); transform-origin: left; transition: transform .18s; }
+.moment:hover::before { transform: scaleX(1); }
+.m-bg-yr { font-family: var(--fd); font-size: 52px; font-weight: 400; color: var(--maroon); opacity: .06; position: absolute; top: .25rem; right: .4rem; line-height: 1; letter-spacing: -.02em; }
+.m-badge { font-family: var(--fu); font-size: 8px; letter-spacing: .1em; text-transform: uppercase; padding: 2px 7px; border: 1px solid; display: inline-block; margin-bottom: .65rem; }
+.m-title { font-family: var(--fd); font-size: 18px; color: var(--text); line-height: 1.25; margin-bottom: .4rem; position: relative; z-index: 1; }
+.m-stat { font-family: var(--fm); font-size: 9.5px; color: var(--light); line-height: 1.55; margin-bottom: .4rem; }
+.m-cta { font-family: var(--fu); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--maroon); opacity: .6; }
+
+/* ─── SOURCES ─── */
+.src-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: .75rem; }
+.src-card { background: #fff; border: 1px solid var(--border); padding: .9rem 1rem; }
+.src-badge { font-family: var(--fu); font-size: 8px; letter-spacing: .08em; text-transform: uppercase; padding: 2px 7px; border: 1px solid; display: inline-block; margin-bottom: .4rem; }
+.src-name { font-family: var(--fu); font-size: 13px; font-weight: 500; color: var(--text); margin-bottom: .2rem; }
+.src-cov { font-family: var(--fb); font-size: 11px; color: var(--light); line-height: 1.55; margin-bottom: .4rem; font-style: italic; }
+.src-conf { display: flex; align-items: center; gap: .3rem; font-family: var(--fm); font-size: 9px; color: var(--light); }
+.cdots { display: flex; gap: 2px; }
+.cd { width: 6px; height: 6px; border-radius: 50%; background: var(--border); }
+.cd.on { background: var(--maroon); }
+.b-pak  { color: var(--maroon); border-color: rgba(98,13,60,.25); background: rgba(98,13,60,.04); }
+.b-intl { color: #1e3a8a;      border-color: rgba(30,58,138,.2); background: rgba(30,58,138,.04); }
+.b-acad { color: #78350f;      border-color: rgba(120,53,15,.2); background: rgba(241,194,34,.07); }
+
+/* ─── FOOTER ─── */
+footer { background: var(--text); padding: 3rem 2rem; }
+.foot-in { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.foot-logo { font-family: var(--fu); font-size: 9px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.4); margin-bottom: .4rem; }
+.foot-brand { font-family: var(--fd); font-size: 20px; color: #fff; font-weight: 400; margin-bottom: .5rem; }
+.foot-brand em { font-style: italic; color: var(--yellow); }
+.foot-note { font-family: var(--fu); font-size: 11px; color: rgba(255,255,255,.3); line-height: 1.8; max-width: 480px; }
+.foot-note strong { color: rgba(255,255,255,.5); }
+.foot-meta { font-family: var(--fm); font-size: 9px; color: rgba(255,255,255,.2); line-height: 2.1; text-align: right; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 1024px) { .arch-grid { grid-template-columns: 1fr; } .arch-panel { position: static; } .moments-grid { grid-template-columns: repeat(2,1fr); } .src-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 640px)  { .hero-stats { grid-template-columns: repeat(2,1fr); } .moments-grid { grid-template-columns: 1fr; } .src-grid { grid-template-columns: 1fr; } .foot-in { grid-template-columns: 1fr; } .foot-meta { text-align: left; } .nav-links { display: none; } }
+</style>
+</head>
+<body>
+
+<!-- BRAND BAR -->
+<div class="brand-bar"><strong>Takshashila Institution</strong> &nbsp;·&nbsp; Pakistan Civil-Military Intelligence Platform &nbsp;·&nbsp; Open Source Research</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-title">Asim Munir: <em>Power, Politics &amp; Pakistan</em></div>
+    <div class="nav-links">
+      <a class="nav-a" href="#network">Power Network</a>
+      <a class="nav-a" href="#timeline">Timeline</a>
+      <a class="nav-a" href="#architecture">Institutions</a>
+      <a class="nav-a" href="#moments">Key Moments</a>
+      <a class="nav-a" href="#sources">Sources</a>
+    </div>
+    <div class="nav-ref">PAK-CM-MNR · June 2026</div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">Pakistan · Civil-Military Intelligence Platform · 2022–2026</div>
+    <h1 class="hero-h1">How did <em>Asim Munir</em><br>become Pakistan's<br>most powerful figure?</h1>
+    <p class="hero-sub">Rise, relationships, and the reshaping of a nation's power structure</p>
+    <p class="hero-lede">An interactive research platform for scholars, policymakers, journalists, and diplomats — tracking the rise of Pakistan's Field Marshal and Chief of Defence Forces from his ISI removal in 2019 to constitutional immunity in 2025.</p>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-n">38+</div><div class="hstat-l">Years of service<br>Commissioned 1986</div></div>
+      <div class="hstat"><div class="hstat-n">8 mo</div><div class="hstat-l">As DG ISI · 2018–19<br>Shortest tenure ever</div></div>
+      <div class="hstat"><div class="hstat-n">Nov '22</div><div class="hstat-l">Appointed COAS by<br>PM Shehbaz Sharif</div></div>
+      <div class="hstat"><div class="hstat-n">CDF</div><div class="hstat-l">Chief of Defence Forces<br>since December 2025</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- POWER NETWORK -->
+<section id="network" class="section alt">
+  <div class="inner">
+    <div class="kicker">Power Landscape</div>
+    <h2 class="section-title">Who connects to whom</h2>
+    <div class="rule"></div>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem">
+      <p class="section-sub" style="margin-bottom:0">Hover any node to explore relationships. Drag to rearrange. Filter by actor type.</p>
+      <div class="filters" id="net-filters" style="margin-bottom:0">
+        <button class="btn-filter active" data-f="all">All</button>
+        <button class="btn-filter" data-f="mil">Military</button>
+        <button class="btn-filter" data-f="ally">Allied Political</button>
+        <button class="btn-filter" data-f="adv">Domestic Adversary</button>
+        <button class="btn-filter" data-f="india">India</button>
+        <button class="btn-filter" data-f="intl">International</button>
+        <button class="btn-filter" data-f="cont">Contested</button>
+      </div>
+    </div>
+    <svg id="net-svg"></svg>
+    <div id="net-legend"></div>
+    <div class="net-hint">Node size = relative influence &nbsp;·&nbsp; Line weight = relationship strength &nbsp;·&nbsp; Drag freely</div>
+  </div>
+</section>
+<div id="net-tt">
+  <div class="tt-cat" id="tt-cat"></div>
+  <div class="tt-name" id="tt-name"></div>
+  <div class="tt-line"></div>
+  <ul class="tt-facts" id="tt-facts"></ul>
+</div>
+
+<!-- TIMELINE -->
+<section id="timeline" class="section">
+  <div class="inner">
+    <div class="kicker">The Ascent</div>
+    <h2 class="section-title">From Frontier Force to <em>Field Marshal</em></h2>
+    <div class="rule"></div>
+    <p class="section-sub">Click any event for full analysis. Drag to scroll. Filter by category below.</p>
+    <div class="filters" id="tl-filters"></div>
+  </div>
+  <div style="padding:0 2rem;max-width:1200px;margin:0 auto">
+    <div class="tl-scroll" id="tl-scroll">
+      <div class="tl-track" id="tl-track">
+        <svg id="tl-arrows"></svg>
+      </div>
+    </div>
+    <div style="font-family:var(--fm);font-size:9px;color:var(--light);margin-top:.4rem">← Drag or scroll · Click events to expand →</div>
+  </div>
+</section>
+
+<!-- INSTITUTIONS -->
+<section id="architecture" class="section alt">
+  <div class="inner">
+    <div class="kicker">Institutional Architecture</div>
+    <h2 class="section-title">How Power Works in Pakistan</h2>
+    <div class="rule"></div>
+    <p class="section-sub">Pakistan's constitutional structure and its effective power structure are distinct. Click any institution to see its relationship with the military establishment.</p>
+    <div class="arch-grid">
+      <div class="arch-svg-wrap">
+        <svg id="arch-svg" viewBox="0 0 800 370" style="font-family:'IBM Plex Sans',system-ui,sans-serif"></svg>
+      </div>
+      <div class="arch-panel" id="arch-panel">
+        <div class="ap-empty">← Select an institution to see its influence level and analytical context.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEY MOMENTS -->
+<section id="moments" class="section">
+  <div class="inner">
+    <div class="kicker">Defining Moments</div>
+    <h2 class="section-title">Eight Events That <em>Changed Everything</em></h2>
+    <div class="rule"></div>
+    <p class="section-sub">The critical inflection points of the Munir era. Click any card for full analysis.</p>
+    <div class="moments-grid" id="moments-grid"></div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section id="sources" class="section alt">
+  <div class="inner">
+    <div class="kicker">Source Architecture</div>
+    <h2 class="section-title">Evidence &amp; Provenance</h2>
+    <div class="rule"></div>
+    <p class="section-sub">Every claim is grounded in open-source reporting and scholarship. All interpretive assessments require independent verification for scholarly use.</p>
+    <div class="filters" id="src-filters">
+      <button class="btn-filter active" data-src="all">All</button>
+      <button class="btn-filter" data-src="pak">Pakistan Media</button>
+      <button class="btn-filter" data-src="intl">International</button>
+      <button class="btn-filter" data-src="acad">Academic &amp; Think Tank</button>
+    </div>
+    <div class="src-grid" id="src-grid"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="foot-logo">Takshashila Institution · Intelligence Platform</div>
+      <div class="foot-brand">Asim Munir: <em>Power, Politics &amp; Pakistan</em></div>
+      <p class="foot-note"><strong>Methodology:</strong> Open-source synthesis from Pakistani and international media, academic scholarship, and published policy analysis. No classified sources. Interpretive assessments are analytical judgements requiring independent verification. Current to June 2026.<br><br><strong>Key sources:</strong> Ayesha Siddiqa, <em>Military Inc.</em> · Husain Haqqani, <em>Pakistan: Between Mosque and Military</em> · C. Christine Fair, <em>Fighting to the End</em> · Shuja Nawaz, <em>Crossed Swords</em> · ICG Pakistan Briefings · ORF, Carnegie, Stimson analyses 2025–26.</p>
+    </div>
+    <div class="foot-meta">
+      Platform: PAK-CM-MNR v4.0<br>Published: June 2026<br>Open Source<br>Audience: Policy / Research<br>Framework: Takshashila
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div id="modal">
+  <div class="modal-card">
+    <button class="m-close" onclick="closeModal()">✕</button>
+    <div class="m-cat" id="m-cat"></div>
+    <div class="m-date" id="m-date"></div>
+    <div class="m-title" id="m-title"></div>
+    <div class="m-rule"></div>
+    <div class="m-desc" id="m-desc"></div>
+    <div class="m-sig" id="m-sig"></div>
+    <div class="m-src" id="m-src"></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+/* ═══════════════════════════════════════════════════════
+   DATA
+═══════════════════════════════════════════════════════ */
+
+const NODES = [
+  {id:'munir', lbl:'Field Marshal\nAsim Munir', g:'self', r:26, cat:'Subject',
+   facts:['Chief of Army Staff Nov 2022 – Dec 2025; Chief of Defence Forces Dec 2025–','Only Pakistan\'s 2nd Field Marshal (promoted May 20, 2025 after Operation Sindoor)','27th Amendment (Nov 2025): granted lifelong immunity from criminal prosecution','Former DG ISI Oct 2018 – Jun 2019 — removed by Imran Khan (shortest tenure ever)','Hafiz-e-Quran; commissioned 23rd Frontier Force Regiment, 1986']},
+  {id:'ghq', lbl:'GHQ / Army', g:'mil', r:20, cat:'Military Institution',
+   facts:['General Headquarters, Rawalpindi — 600,000+ personnel','9 Corps Commands across Pakistan\'s strategic geography','All senior appointments flow through COAS/CDF authority','CPEC security, counterterrorism operations, Gulf diplomacy all channelled via GHQ']},
+  {id:'isi', lbl:'ISI', g:'mil', r:18, cat:'Intelligence',
+   facts:['Pakistan\'s premier intelligence agency; DG appointed by COAS','Munir was DG ISI for 8 months (2018–19); removed by Imran Khan','Post–May 9, 2023: counter-PTI operations significantly expanded','Political monitoring function operates across all parties and institutions']},
+  {id:'corps', lbl:'Corps\nCommands', g:'mil', r:14, cat:'Military',
+   facts:['9 Corps across Pakistan; Munir commanded Gujranwala Corps 2019–21','Lahore (II Corps) and Rawalpindi (X Corps) most politically sensitive','May 9, 2023: Jinnah House — Lahore Corps Commander\'s residence — was attacked','Corps Commanders key to political signalling and internal security']},
+  {id:'shehbaz', lbl:'PM Shehbaz\nSharif', g:'ally', r:16, cat:'Allied Political',
+   facts:['PM Apr 2022–Aug 2023 and Feb 2024–present','Appointed Munir as COAS on 29 November 2022 — key constitutional act','Relationship: symbiotic; civilian authority constrained by military establishment','Accompanied Munir to White House and Oval Office meetings (2025)']},
+  {id:'nawaz', lbl:'Nawaz Sharif\nPML-N', g:'ally', r:15, cat:'Allied Political',
+   facts:['PML-N patriarch; returned from London exile October 2023','Conviction suspensions widely attributed to establishment direction','Provides political legitimacy to the post-2024 settlement','PML-N crucial to passing 26th and 27th Constitutional Amendments']},
+  {id:'ppp', lbl:'PPP / Zardari', g:'ally', r:12, cat:'Allied Political',
+   facts:['Coalition partner; Asif Ali Zardari elected President April 2024','Bilawal Bhutto provided PPP votes for both 26th and 27th Amendments','PPP provides parliamentary arithmetic for establishment-backed legislation','Historical military antagonism set aside under anti-PTI alignment']},
+  {id:'imran', lbl:'Imran Khan\n(Imprisoned)', g:'adv', r:22, cat:'Domestic Adversary',
+   facts:['Former PM 2018–22; PTI founder; dismissed Munir from DG ISI (June 2019)','Imprisoned since August 2023; convicted in Toshakhana, cipher, and iddat cases','Toshakhana: 3 years · Cipher: 10 years · Iddat: 7 years','Retains Pakistan\'s largest individual political following despite incarceration']},
+  {id:'pti', lbl:'PTI\nOpposition', g:'adv', r:17, cat:'Domestic Adversary',
+   facts:['Cricket bat symbol stripped by ECP, December 2023','8,000+ members arrested following May 9, 2023','Won most National Assembly seats in Feb 2024 elections as independents','Blocked from forming government; KP province remains under PTI governance']},
+  {id:'india', lbl:'India', g:'india', r:22, cat:'India',
+   facts:['Pahalgam attack: April 22, 2025 — 26 civilians killed; India blamed JeM & LeT','Operation Sindoor: India struck 9 terror infrastructure sites on May 7, 2025 (night of May 6–7)','Pakistan retaliated (Op. Bunyan al-Marsoos); India then struck Pakistani air defence systems','Ceasefire: May 10, 2025 — brokered by US; both sides claimed success','Munir promoted Field Marshal May 20, framing conflict as Pakistan\'s victory (contested by India)','No formal diplomatic normalisation; Kashmir dispute ongoing; nuclear deterrence central']},
+  {id:'saudi', lbl:'Saudi Arabia\n& UAE', g:'intl', r:15, cat:'International Partner',
+   facts:['Saudi Arabia deposited ~$2bn, UAE ~$1bn into SBP (2022–23) — averted default','September 2025: Saudi-Pakistan Strategic Mutual Defence Pact — nuclear umbrella extended to Riyadh','Pact stipulates: any attack on either = act of aggression against both','Military-to-military channel is Munir\'s primary relationship path to Gulf']},
+  {id:'china', lbl:'China\n/ CPEC', g:'intl', r:15, cat:'International Partner',
+   facts:['80%+ of Pakistan\'s arms imports from China (SIPRI data)','Chinese J-10CE jets & PL-15 missiles used in Pakistan\'s May 2025 response','Chinese Ambassador praised PAF for "commendable utilisation of Chinese equipment" (May 20, 2025)','CPEC ~$65bn committed; Munir visited Beijing in April 2023 and July 2025','China views Pakistan as strategic access to Indian Ocean and counter to India']},
+  {id:'us', lbl:'United States\n/ Trump', g:'intl', r:15, cat:'International Partner',
+   facts:['Trump hosted Munir for White House lunch: June 18, 2025 — unprecedented for Pakistani COAS','Second meeting: Oval Office, September 25, 2025 — gifts exchanged','Trump claimed credit for India-Pakistan ceasefire (denied by India and contested by Pakistan)','ISKP: Pakistan arrested Mohammed Sharifullah — senior ISIS-K operative behind 2021 Kabul Abbey Gate bombing','CENTCOM described Pakistan as a "phenomenal partner" on counterterrorism (2025)','Relationship described as "budding bromance"; significant reset of strained US-Pakistan ties']},
+  {id:'imf', lbl:'IMF / EFF', g:'intl', r:12, cat:'International Finance',
+   facts:['$3bn Stand-By Arrangement (June 2023); expanded to $7bn EFF (July 2024)','Military Gulf diplomacy unlocked IMF confidence in 2022–23','Reform conditionality (fiscal, energy, exchange rate) provides external accountability','Pakistan\'s debt trajectory requires continued IMF engagement through 2026+']},
+  {id:'judiciary', lbl:'Judiciary\n(Restructured)', g:'cont', r:15, cat:'Contested Institution',
+   facts:['26th Amendment (Oct 21, 2024): created Constitutional Bench; changed CJ appointment process','ICJ called 26th Amendment "a blow to judicial independence and the rule of law"','27th Amendment (Nov 2025): created Federal Constitutional Court (FCC) above Supreme Court','27th Amendment: FCC has sweeping powers previously held by Supreme Court','Three judges resigned in protest: Justices Syed Mansoor Ali Shah, Athar Minallah, and LHC\'s Shams Mehmood Mirza']},
+  {id:'ecp', lbl:'ECP', g:'cont', r:11, cat:'Contested Institution',
+   facts:['Stripped PTI\'s cricket bat electoral symbol, December 2023','2024 elections: EU EOM and FAFEN documented widespread irregularities','Formally independent; substantive independence in high-stakes decisions disputed','Delimitation prior to 2024 elections criticised as favouring PML-N']},
+  {id:'media', lbl:'Media\n/ PEMRA', g:'cont', r:11, cat:'Contested Institution',
+   facts:['PEMRA broadcast restrictions on PTI press conferences and leaders','ISI pressure on media owners documented by CPJ and RSF','Pakistan ranked severely in 2025 RSF Press Freedom Index','Digital/social media more contested; some investigative journalism survives']},
+];
+
+const LINKS = [
+  {s:'munir',t:'ghq',v:5},{s:'munir',t:'isi',v:5},{s:'munir',t:'corps',v:4},
+  {s:'munir',t:'shehbaz',v:3},{s:'munir',t:'nawaz',v:3},{s:'munir',t:'ppp',v:2},
+  {s:'munir',t:'imran',v:5},{s:'munir',t:'pti',v:4},{s:'munir',t:'india',v:5},
+  {s:'munir',t:'saudi',v:4},{s:'munir',t:'china',v:4},{s:'munir',t:'us',v:4},
+  {s:'munir',t:'imf',v:3},{s:'munir',t:'judiciary',v:4},{s:'munir',t:'ecp',v:2},
+  {s:'munir',t:'media',v:3},{s:'imran',t:'pti',v:5},{s:'imran',t:'isi',v:3},
+  {s:'shehbaz',t:'nawaz',v:4},{s:'ppp',t:'shehbaz',v:3},{s:'ghq',t:'isi',v:4},
+  {s:'saudi',t:'imf',v:2},{s:'us',t:'imf',v:2},{s:'china',t:'saudi',v:1},
+];
+
+const CMAP = {self:'#620d3c',mil:'#1e3a8a',ally:'#14532d',adv:'#7c2d12',india:'#991b1b',intl:'#4c1d95',cont:'#78350f'};
+const CNAME = {self:'Subject',mil:'Military',ally:'Allied Political',adv:'Domestic Adversary',india:'India',intl:'International',cont:'Contested'};
+
+/* ═══════════════════════════════════════════════════════
+   TIMELINE EVENTS
+═══════════════════════════════════════════════════════ */
+const EVENTS = [
+  {id:'e1',yr:'1986',title:'Commissioned',sub:'23rd Frontier Force Rgt.',x:80,up:true,c:'c-mil',cat:'Military',
+   desc:'Commissioned at PMA Kakul into the 23rd Frontier Force Regiment. Munir had memorised the entire Quran (Hafiz-e-Quran) — a rare distinction among Pakistan Army officers that defined his public identity. The Frontier Force\'s counterinsurgency tradition in the NW Frontier shaped his early operational thinking.',
+   sig:'Established both Munir\'s military career and a religious credential that distinguishes him from most of Pakistan\'s secular military elite — later deployed in political communications.',
+   src:'PMA Kakul records; secondary accounts (Shuja Nawaz, Crossed Swords; C. Christine Fair, Fighting to the End)'},
+  {id:'e2',yr:'2017–18',title:'DG Military Intelligence',sub:'GHQ; under COAS Bajwa',x:190,up:false,c:'c-int',cat:'Intelligence',
+   desc:'Appointed Director General Military Intelligence (DGMI) under COAS General Bajwa. The DGMI oversees Army internal intelligence: counterintelligence, military discipline, and ISI liaison. Munir\'s performance here directly led to his ISI appointment.',
+   sig:'Built Munir\'s intelligence credentials; placed him in Bajwa\'s inner circle as the recommended candidate for DG ISI.',
+   src:'Pakistani defence journalism; Haqqani, Siddiqa academic accounts'},
+  {id:'e3',yr:'Oct 2018',title:'Appointed DG ISI',sub:'Pakistan\'s apex intel. post',x:280,up:true,c:'c-int',cat:'Intelligence',
+   desc:'PM Imran Khan appointed Munir as DG ISI on COAS Bajwa\'s recommendation. The ISI directorship is Pakistan\'s most politically consequential intelligence post — commanding foreign, domestic, and political intelligence operations.',
+   sig:'Placed Munir at the apex of Pakistan\'s intelligence architecture. This appointment set in motion the personal antagonism with Imran Khan that structured the entire post-2022 civil-military order.',
+   src:'Dawn, The News International (Oct 2018); ISPR statements'},
+  {id:'e4',yr:'Jun 2019',title:'Removed from ISI',sub:'8 months — shortest ever',x:375,up:false,c:'c-int',cat:'Intelligence',
+   desc:'PM Imran Khan removed Munir after approximately 8 months — the shortest ISI directorship on record. Multiple investigative accounts (Umar Cheema, The News; Cyril Almeida, Dawn) indicate Munir briefed Khan on intelligence regarding alleged misconduct involving individuals close to the PM. Khan found this unwelcome. Lt. Gen. Faiz Hameed replaced him.',
+   sig:'Created the foundational personal antagonism between Munir and Imran Khan. Munir\'s removal proved a political detour, not a terminus — he recovered through institutional channels over the following three years.',
+   src:'Umar Cheema, The News; Cyril Almeida, Dawn; multiple senior political source accounts'},
+  {id:'e5',yr:'2019–22',title:'Corps Cmdr. Gujranwala',sub:'Rehabilitation continues',x:490,up:true,c:'c-mil',cat:'Military',
+   desc:'Posted as Corps Commander Gujranwala (II Corps, central Punjab), then Adjutant General and Quarter Master General at GHQ. While rivals like Faiz Hameed appeared more prominent, Munir maintained his institutional trajectory — emerging as the most senior COAS candidate by late 2022.',
+   sig:'Transformed political demotion into institutional rehabilitation. Seniority-based appointment process would eventually bring him to the top.',
+   src:'Pakistani military records; The News; Express Tribune'},
+  {id:'e6',yr:'Apr 2022',title:'Imran Khan Removed',sub:'No-confidence vote succeeds',x:595,up:false,c:'c-pol',cat:'Political',
+   desc:'The PDM coalition removed PM Imran Khan via no-confidence vote on April 10, 2022. The military establishment, which had withdrawn support from Khan during 2021–22 over multiple disputes, did not intervene. Shehbaz Sharif became PM.',
+   sig:'Directly enabled Munir\'s COAS appointment. Created the political alignment — military establishment + PML-N — that defines the post-2022 order.',
+   src:'Dawn, Geo News (April 2022); National Assembly proceedings records'},
+  {id:'e7',yr:'29 Nov 2022',title:'Appointed 17th COAS',sub:'By PM Shehbaz Sharif',x:665,up:true,c:'c-mil',cat:'Military',
+   desc:'PM Shehbaz Sharif appointed General Asim Munir as Pakistan\'s 17th Chief of Army Staff on the day of General Bajwa\'s retirement. Selected from six lieutenant generals, Munir was the most senior. His history of removal by Imran Khan created a structural incentive alignment with the PDM government.',
+   sig:'Inaugurated the most consequential civil-military realignment in Pakistan since the era of formal martial law.',
+   src:'PM\'s official appointment notification; Dawn, ARY, Geo News (Nov 29, 2022)'},
+  {id:'e8',yr:'Dec 22–Mar 23',title:'Gulf Economic Diplomacy',sub:'Pakistan averts sovereign default',x:740,up:false,c:'c-eco',cat:'Economic',
+   desc:'Facing potential sovereign default, Munir conducted COAS-level diplomatic visits to Saudi Arabia, UAE, and China — securing ~$2bn Saudi deposit, $1bn UAE deposit, and Chinese debt refinancing. This military-led economic intervention supplemented civilian diplomatic channels and stabilised foreign exchange reserves.',
+   sig:'Established the COAS as de facto co-director of Pakistan\'s economic foreign policy — expanding military authority into strategic finance, a domain previously dominated by civilian institutions.',
+   src:'State Bank of Pakistan disclosures; Reuters, Bloomberg, FT; Pakistan Finance Ministry'},
+  {id:'e9',yr:'9 May 2023',title:'May 9 — The Crisis',sub:'PTI attacks military installations',x:815,up:true,c:'c-cri',cat:'Crisis',
+   desc:'Imran Khan\'s NAB arrest triggered mass PTI mobilisation. Supporters attacked military installations across 12+ cities: the Jinnah House (Corps Commander Lahore\'s residence) was entered and partly set on fire; GHQ\'s outer perimeter was breached. The military designated the events "terrorism" and launched a comprehensive state response: 8,000+ arrests, military court prosecutions, and systematic dismantling of PTI\'s political infrastructure.',
+   sig:'The single most consequential event of the Munir era. Provided institutional justification for the sustained military campaign against PTI and permanently altered Pakistan\'s civil-military equilibrium.',
+   src:'Dawn, The News, ARY (9 May 2023); HRCP documentation; EU EOM Pakistan 2024; FAFEN reports'},
+  {id:'e10',yr:'Jun 2023',title:'IMF $3bn Stand-By',sub:'Sovereign default averted',x:865,up:false,c:'c-eco',cat:'Economic',
+   desc:'Pakistan secured a $3 billion IMF Stand-By Arrangement in June 2023, averting imminent default. Military Gulf diplomacy and political stability guarantees underpinned IMF board confidence. Reforms imposed: fiscal consolidation, energy price adjustments, exchange rate liberalisation. The SBA was expanded to a $7bn EFF in July 2024.',
+   sig:'Demonstrated military as indispensable economic actor in international creditor relationships — not merely a security guarantor.',
+   src:'IMF press release (July 2023); Reuters, FT; Pakistan Finance Ministry; SBP'},
+  {id:'e11',yr:'2023–24',title:'Imran Khan Convicted',sub:'3 convictions; 20+ years combined',x:920,up:true,c:'c-leg',cat:'Legal',
+   desc:'Imran Khan was convicted in three cases: Toshakhana (Aug 2023, 3 years), cipher case (Jan 2024, 10 years), and iddat case (Jan 2024, 7 years). Combined sentences rendered him legally disqualified. He remains imprisoned. Simultaneously, Nawaz Sharif\'s convictions were suspended by courts — a contrast widely noted by analysts as differential legal treatment.',
+   sig:'Legally removed Pakistan\'s most popular political figure from electoral competition. The differential application of law between Khan and Nawaz Sharif illustrated establishment preferences rendered visible through the courts.',
+   src:'Court verdicts; Dawn, The News (Aug 2023–Jan 2024); Human Rights Watch; Amnesty International'},
+  {id:'e12',yr:'8 Feb 2024',title:'Managed Elections',sub:'PTI blocked; PML-N empowered',x:1010,up:false,c:'c-pol',cat:'Political',
+   desc:'General elections held with mobile internet cut on election day. PTI-affiliated independents (denied party symbol since Dec 2023) won the largest bloc of NA seats. Through form-rejection controversies, alleged vote manipulation (documented by EU EOM and FAFEN), and reserved seat allocations, PML-N formed a coalition. Shehbaz Sharif became PM; Asif Zardari became President (April 2024).',
+   sig:'Demonstrated both the limits of establishment control of public opinion (PTI voters defied crackdown) and the capacity to translate unwanted electoral results into preferred governmental outcomes through institutional mechanisms.',
+   src:'EU EOM Final Report Pakistan 2024; FAFEN election monitoring; Dawn, The News; Reuters'},
+  {id:'e13',yr:'Oct 21, 2024',title:'26th Amendment',sub:'Constitutional Bench; SC powers curtailed',x:1115,up:true,c:'c-leg',cat:'Legal / Constitutional',
+   desc:'The 26th Constitutional Amendment was rushed through Parliament in an extraordinary overnight session. Key changes: (1) created Constitutional Benches within courts to hear constitutional cases — with government-dominated Judicial Commission selecting the panel; (2) replaced seniority-based CJ appointment with parliamentary committee selection; (3) enabled politically influenced bench assignment. The ICJ called it "a blow to judicial independence and the rule of law."',
+   sig:'First of two major constitutional restructurings under Munir. Set the template for the more sweeping 27th Amendment. Marked the beginning of the end for the Supreme Court\'s institutional independence.',
+   src:'Pakistan Gazette (Oct 21, 2024); ICJ condemnation; ConstitutionNet analysis (Dec 2024); Verfassungsblog analysis (April 2025)'},
+  {id:'e14',yr:'Apr 22 – May 10, 2025',title:'Pahalgam & Op. Sindoor',sub:'Most serious India-Pakistan conflict since 1999',x:1265,up:false,c:'c-cri',cat:'Crisis — India',
+   desc:'April 22, 2025: terrorist attack in Pahalgam, Indian-administered Kashmir killed 26 civilians. India attributed the attack to Pakistan-based Jaish-e-Mohammed and Lashkar-e-Taiba; Pakistan denied involvement. May 7, 2025 (night of May 6–7): India launched Operation Sindoor — striking 9 terror infrastructure sites in Pakistan and PoK. Pakistan retaliated (Operation Bunyan al-Marsoos) using Chinese J-10CE jets and PL-15 missiles. India then struck Pakistani air defence systems. The conflict lasted approximately 88 hours. Ceasefire: May 10, 2025 — brokered by US (Trump claimed credit, which India did not fully endorse). Outcomes contested: India claims it inflicted significant damage on Pakistani military infrastructure including 11 air bases; Pakistan framed the outcome as successful defence and "divine victory."',
+   sig:'Transformed Munir\'s domestic political standing — despite contested military outcomes, he was framed as the defender of Pakistan\'s sovereignty. Promoted to Field Marshal May 20. Accelerated China-Pakistan military credibility. Reset US-Pakistan relations. The crisis directly precipitated the 27th Constitutional Amendment framed as national security consolidation.',
+   src:'Indian MEA Operation Sindoor statements; ISPR Pakistan statements (May 2025); Global Security (detailed account); AP (Munir Field Marshal promotion); Stimson Center (June 2025); Carnegie Endowment (Oct 2025); The Diplomat (May 2026)'},
+  {id:'e15',yr:'May 20, 2025',title:'Promoted to Field Marshal',sub:'Pakistan\'s 2nd ever; only after Ayub Khan (1959)',x:1305,up:true,c:'c-mil',cat:'Military',
+   desc:'Pakistan\'s cabinet formally promoted COAS Munir to Field Marshal on May 20, 2025, citing his leadership during Operation Bunyan al-Marsoos. He became only Pakistan\'s second Field Marshal — the first being Ayub Khan, who self-promoted in 1959 after his coup and later became military dictator. Indian sources noted the irony of promotion after what they termed a military defeat; Pakistani sources celebrated it as recognition of successful defence.',
+   sig:'Historically, Pakistan\'s only previous Field Marshal used the rank as a platform for political dominance. Munir\'s elevation — later reinforced by 27th Amendment immunity — represents a new form of constitutionally protected military authority that goes beyond anything in Pakistan\'s post-1971 history.',
+   src:'AP report on Field Marshal promotion; Geo News (May 20, 2025); India TV News analysis; The Diplomat (May 2026)'},
+  {id:'e16',yr:'Jun–Sep 2025',title:'Trump–Munir Meetings',sub:'Two White House visits; Saudi defence pact',x:1355,up:false,c:'c-dip',cat:'Diplomatic',
+   desc:'June 18, 2025: Trump hosted Munir for lunch at the White House — unprecedented for a Pakistani military chief. Munir also visited CENTCOM headquarters. September 25, 2025: second meeting in the Oval Office; PM Shehbaz accompanied. Gifts exchanged. The relationship was described as a "budding bromance." CENTCOM called Pakistan a "phenomenal partner" citing the arrest of Mohammed Sharifullah — a senior ISIS-K operative who planned the August 2021 Kabul Abbey Gate bombing that killed 13 US soldiers. ISKP cooperation cited as key to relationship reset. September 2025: Pakistan signed a Strategic Mutual Defence Pact with Saudi Arabia — any attack on either = act of aggression against both; nuclear umbrella effectively extended to Riyadh.',
+   sig:'US-Pakistan relationship reset was the most significant since 9/11. Munir elevated Pakistan\'s international standing post-Sindoor. Saudi defence pact transformed Pakistan from financial supplicant to security partner. Both relationships complicated by China ties — Munir navigating competing great power relationships simultaneously.',
+   src:'ORF Issue Brief No. 847 (Nov 2025); Washington Times (Dec 2025); CENTCOM statements; Reuters (Sept 2025); official White House photo (Oval Office, Sep 25, 2025)'},
+  {id:'e17',yr:'Nov 2025',title:'27th Constitutional Amendment',sub:'FCC created; Field Marshal immunity; CDF post',x:1470,up:true,c:'c-leg',cat:'Legal / Constitutional',
+   desc:'The 27th Constitutional Amendment (November 2025) was described by critics as "militarised constitution 2025 passed by an unelected parliament" (former Senator Afrasiab Khattak). Key provisions: (1) created Federal Constitutional Court (FCC) above the Supreme Court, with sweeping powers previously held by the SC; (2) Field Marshal Munir granted lifelong immunity from criminal cases and arrest — similar to presidential immunity; (3) formalised a new position of Chief of Defence Forces (CDF) with a 5-year term; (4) expanded executive control over FCC judicial appointments. Three judges resigned in protest: SC Justices Syed Mansoor Ali Shah and Athar Minallah, and LHC Justice Shams Mehmood Mirza. ICJ called the changes "alarming" and said they would "significantly impair the judiciary\'s ability to hold the executive accountable." Amnesty International condemned the amendment. In December 2025, Munir was appointed Pakistan\'s first CDF for a 5-year term.',
+   sig:'Together, the 26th and 27th Amendments represent the most fundamental restructuring of Pakistan\'s constitutional order since Zia ul-Haq\'s 8th Amendment (1985). The FCC above the SC, combined with the CDF\'s constitutional immunity and 5-year tenure, institutionalises military authority at a constitutional level unprecedented in Pakistan\'s formal democracy. Analysts describe the result as "a renewed elite compact between civilian and military actors" — a managed constitutional order with a formal legal architecture.',
+   src:'ICJ condemnation (Nov 13, 2025); ConstitutionNet analysis (Nov 28, 2025); Supreme Court Observer (April 2, 2026); Tribune India (Nov 11, 2025); The Friday Times (Nov 10, 2025); ANI; The Diplomat (May 2026)'},
+];
+
+const PHASES = [
+  {id:'F',lbl:'Foundations',x:0,w:190,bg:'rgba(0,0,0,.025)'},
+  {id:'I',lbl:'Intelligence Apex',x:190,w:220,bg:'rgba(241,194,34,.07)'},
+  {id:'R',lbl:'Removal & Rehab',x:410,w:210,bg:'rgba(0,0,0,.025)'},
+  {id:'C',lbl:'Supreme Command → Field Marshal & CDF',x:620,w:1080,bg:'rgba(98,13,60,.03)'},
+];
+
+const ARCH_DATA = {
+  coas:{name:'CDF / Field Marshal Asim Munir',sub:'Chief of Defence Forces (Dec 2025–); COAS (Nov 2022–Dec 2025)',cat:'Supreme Military Command',inf:99,
+   facts:['Apex of Pakistan\'s military hierarchy; appoints all senior commanders','600,000+ active personnel; Pakistan\'s most powerful state institution','27th Amendment (Nov 2025): lifelong immunity from criminal prosecution','CDF appointment (Dec 2025): 5-year term; ranks above COAS','Conducts independent foreign policy alongside and often surpassing civilian channels'],
+   note:'Field Marshal Munir is Pakistan\'s first Chief of Defence Forces — a role created by the 27th Amendment specifically for him, with a constitutionally guaranteed 5-year term and immunity from criminal prosecution.'},
+  ghq:{name:'GHQ / Pakistan Army',sub:'General Headquarters, Rawalpindi',cat:'Direct Military Command',inf:98,
+   facts:['Principal staff: AG, QMG, CGS, IGT — all 3-star under CDF','Munir served as AG and QMG (2021–22) before COAS — knows machinery intimately','All major military operations, intelligence appointments, political interventions via GHQ','China supplies 80%+ of arms; Chinese weapons tested in May 2025 response to India'],
+   note:'GHQ is the operational centre of Pakistani state power. All other influence radiates from here.'},
+  isi:{name:'ISI',sub:'DG appointed by and reporting to COAS/CDF',cat:'Intelligence Apex',inf:96,
+   facts:['DG ISI is an Army Lt. General; appointment on COAS recommendation','Political monitoring function operates across all parties, institutions, and media','Post–May 9, 2023: counter-PTI operations substantially expanded','Munir\'s own 2019 removal demonstrates the civilian PM\'s formal right — rarely exercised'],
+   note:'ISI structurally subordinate to GHQ. The DG serves at COAS/CDF\'s discretion.'},
+  pm:{name:"PM's Office / Federal Govt",sub:'Formal civilian executive authority',cat:'Executive Government',inf:72,
+   facts:['PM Shehbaz Sharif: appointed Munir, accompanied him to Washington','Civilian space exists but constrained on security, foreign policy, and PTI-related matters','Foreign economic policy increasingly co-directed with military (Gulf visits, US meetings)','Internal economic reform (IMF conditionality) retains some civilian operational space'],
+   note:'Relationship with GHQ is symbiotic, not directive. The civilian government provides constitutional legitimacy; the military provides political stability and international credibility.'},
+  court:{name:'Federal Constitutional Court (FCC)',sub:'Created by 27th Amendment (Nov 2025)',cat:'Judiciary — Restructured',inf:42,
+   facts:['27th Amendment: FCC created above Supreme Court with sweeping constitutional jurisdiction','FCC effectively stripped SC of powers to review key constitutional and military matters','CJ appointment: parliamentary committee (not seniority) — same method as SC under 26th Amendment','Three judges resigned in protest: Justices Shah, Minallah (SC) and Mirza (LHC)','ICJ: changes will "significantly impair judiciary\'s ability to hold executive accountable"'],
+   note:'26th Amendment (Oct 2024) curtailed SC powers; 27th Amendment (Nov 2025) created FCC above it. Together represent the most fundamental judicial restructuring since 1985.'},
+  ecp:{name:'Election Commission of Pakistan',sub:'Constitutional electoral body',cat:'Contested Institution',inf:64,
+   facts:['Stripped PTI\'s cricket bat symbol (December 2023)','2024 elections: EU EOM and FAFEN documented widespread irregularities','Formally independent; substantive independence in high-stakes decisions disputed','Delimitation processes prior to 2024 favoured PML-N constituencies'],
+   note:'ECP\'s formal independence provides institutional cover; its decisions in 2023–24 were broadly consistent with establishment preferences.'},
+  pti:{name:'PTI / Opposition',sub:'Suppressed but not eliminated',cat:'Adversarial — Suppressed',inf:15,
+   facts:['Imran Khan imprisoned since Aug 2023 on multiple convictions','8,000+ members arrested post–May 9, 2023','Won most NA seats in Feb 2024 as independents — blocked from forming government','KP provincial government remains under PTI: one genuine space of opposition authority','PTI social media was critical of military\'s Operation Sindoor handling (2025)'],
+   note:'PTI demonstrates the limits of establishment management of public opinion. The party retains significant popular support despite systematic suppression. KP is the one domain of real PTI authority.'},
+  intl:{name:'International Community',sub:'IMF, US, EU, rights bodies',cat:'External Constraint',inf:28,
+   facts:['IMF $7bn EFF (2024): reform conditionality creates accountability to external norms','EU EOM 2024 documented election fraud — limited impact on outcome','ICJ, Amnesty International condemned 27th Amendment (Nov–Dec 2025)','US-Pakistan reset (2025) reduces Washington\'s leverage on governance concerns','Trump-Munir relationship further reduces US willingness to raise democratic backsliding'],
+   note:'International pressure is a real but weakening constraint. The 2025 US-Pakistan reset specifically reduced the one Western power most capable of conditioning behaviour.'},
+};
+
+const MOMENTS = [
+  {yr:'2019',cat:'c-int',ctl:'Intelligence',title:'The ISI Removal',stat:'8 months — shortest DG ISI tenure; root of Munir-Imran antagonism',evId:'e4'},
+  {yr:'Nov \'22',cat:'c-mil',ctl:'Military',title:'COAS Appointment',stat:'Appointed by the PM whose predecessor removed him from ISI',evId:'e7'},
+  {yr:'9 May\n2023',cat:'c-cri',ctl:'Crisis',title:'Military Installations Attacked',stat:'12+ cities; 8,000+ arrested; PTI systematically dismantled',evId:'e9'},
+  {yr:'Jun \'23',cat:'c-eco',ctl:'Economic',title:'IMF $3bn Bailout',stat:'Military Gulf diplomacy (Saudi $2bn + UAE $1bn) unlocked IMF',evId:'e10'},
+  {yr:'Feb \'24',cat:'c-pol',ctl:'Electoral',title:'Managed Elections 2024',stat:'PTI won most seats — blocked from power via institutional mechanisms',evId:'e12'},
+  {yr:'May 2025',cat:'c-cri',ctl:'Crisis — India',title:'Operation Sindoor',stat:'88-hour India-Pakistan conflict; Munir promoted Field Marshal May 20',evId:'e14'},
+  {yr:'Jun–Sep\n2025',cat:'c-dip',ctl:'Diplomatic',title:'Trump–Munir "Bromance"',stat:'2 White House meetings; ISKP cooperation; Saudi nuclear umbrella pact',evId:'e16'},
+  {yr:'Nov \'25',cat:'c-leg',ctl:'Constitutional',title:'27th Amendment',stat:'FCC created; Field Marshal immunity; CDF post; 3 judges resigned',evId:'e17'},
+];
+
+const SOURCES = [
+  {n:'Dawn',t:'pak',cov:'Civil-military relations; constitutional amendments; PTI crackdown; Operation Sindoor',c:5},
+  {n:'The News International',t:'pak',cov:'Investigative: ISI removal accounts (Umar Cheema); political source reporting',c:5},
+  {n:'Geo News / ARY',t:'pak',cov:'Breaking political news; elections; military promotions (subject to PEMRA)',c:3},
+  {n:'Express Tribune',t:'pak',cov:'Economic policy; 27th Amendment coverage; security developments',c:4},
+  {n:'Business Recorder',t:'pak',cov:'Economic data; IMF programme; SBP foreign exchange statistics',c:5},
+  {n:'Reuters / AP',t:'intl',cov:'Pakistan political developments; Operation Sindoor; Gulf diplomacy; Munir Field Marshal',c:5},
+  {n:'Financial Times',t:'intl',cov:'Pakistan economy; IMF programme; Gulf investment flows',c:5},
+  {n:'BBC South Asia',t:'intl',cov:'Political developments; India-Pakistan conflict 2025; rights and judiciary',c:5},
+  {n:'The Diplomat',t:'intl',cov:'"A Year After Operation Sindoor" (May 2026); Pakistan-US relations; CDF appointment',c:5},
+  {n:'ICJ (Intl. Commission of Jurists)',t:'acad',cov:'26th Amendment (Oct 2024); 27th Amendment (Nov 2025) detailed legal analysis',c:5},
+  {n:'Observer Research Foundation',t:'acad',cov:'Trump-Munir relationship; Saudi-Pakistan pact; CDF appointment (Issue Brief 847, Nov 2025)',c:5},
+  {n:'International Crisis Group',t:'acad',cov:'Pakistan political stability; PTI crackdown; civil-military dynamics 2022–26',c:5},
+  {n:'ConstitutionNet / ConstitutionNet',t:'acad',cov:'26th Amendment story (Dec 2024); 27th Amendment analysis (Nov 2025)',c:5},
+  {n:'Supreme Court Observer',t:'acad',cov:'"Pakistan: New Court, Old Elite" — 26th and 27th Amendments comparative analysis (April 2026)',c:5},
+  {n:'Carnegie / Stimson Center',t:'acad',cov:'Operation Sindoor military lessons (Oct 2025); Stimson: "Four Days in May" (Jun 2025)',c:5},
+  {n:'FAFEN / EU EOM 2024',t:'acad',cov:'2024 general election monitoring; fraud documentation; process integrity assessment',c:5},
+];
+
+/* ═══════════════════════════════════════════════════════
+   CATEGORY COLOUR MAP (for badges / dots in moments)
+═══════════════════════════════════════════════════════ */
+const CC = {
+  'c-mil':'#1e3a8a','c-int':'#92400e','c-pol':'#620d3c',
+  'c-eco':'#14532d','c-cri':'#7c2d12','c-leg':'#78350f','c-dip':'#4c1d95'
+};
+
+/* ═══════════════════════════════════════════════════════
+   D3 NETWORK
+═══════════════════════════════════════════════════════ */
+let simRef;
+function buildNetwork() {
+  const el = document.getElementById('net-svg');
+  if (!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  const W = el.parentElement.clientWidth || 900, H = 560;
+  el.setAttribute('viewBox', `0 0 ${W} ${H}`);
+
+  const nodes = NODES.map(d => ({...d}));
+  const links = LINKS.map(d => ({source:d.s, target:d.t, value:d.v}));
+
+  const svg = d3.select('#net-svg');
+  simRef = d3.forceSimulation(nodes)
+    .force('link', d3.forceLink(links).id(d=>d.id).distance(d=>160-d.value*10))
+    .force('charge', d3.forceManyBody().strength(-380))
+    .force('center', d3.forceCenter(W/2, H/2))
+    .force('collision', d3.forceCollide().radius(d=>d.r+26));
+
+  const link = svg.append('g').selectAll('line').data(links).join('line')
+    .attr('stroke','#e5e5e5').attr('stroke-width', d=>Math.sqrt(d.value)*1.2);
+
+  const node = svg.append('g').selectAll('g').data(nodes).join('g').attr('cursor','pointer')
+    .call(d3.drag()
+      .on('start',(e,d)=>{if(!e.active)simRef.alphaTarget(.3).restart();d.fx=d.x;d.fy=d.y})
+      .on('drag',(e,d)=>{d.fx=e.x;d.fy=e.y})
+      .on('end',(e,d)=>{if(!e.active)simRef.alphaTarget(0);d.fx=null;d.fy=null}));
+
+  node.append('circle').attr('r',d=>d.r)
+    .attr('fill',d=>CMAP[d.g]).attr('fill-opacity',.15)
+    .attr('stroke',d=>CMAP[d.g]).attr('stroke-width',d=>d.g==='self'?2:1.5).attr('stroke-opacity',1);
+
+  node.each(function(d){
+    const g=d3.select(this), pts=d.lbl.split('\n'), lh=11, off=-(pts.length-1)*lh/2;
+    pts.forEach((p,i)=>g.append('text').attr('text-anchor','middle').attr('y',off+i*lh)
+      .attr('dominant-baseline','central').attr('fill',CMAP[d.g])
+      .attr('font-family',"'IBM Plex Sans',system-ui").attr('font-size',d.r>16?'10px':'9px')
+      .attr('font-weight','500').attr('pointer-events','none').text(p));
+  });
+
+  const tt=document.getElementById('net-tt'), tc=document.getElementById('tt-cat'), tn=document.getElementById('tt-name'), tf=document.getElementById('tt-facts');
+  node.on('mouseover',(e,d)=>{
+    tt.style.display='block';
+    tc.textContent=d.cat; tc.style.color=CMAP[d.g];
+    tn.textContent=d.lbl.replace('\n',' ');
+    tf.innerHTML=d.facts.map(f=>`<li>${f}</li>`).join('');
+  }).on('mousemove',e=>{tt.style.left=(e.clientX+14)+'px';tt.style.top=(e.clientY-10)+'px'})
+    .on('mouseout',()=>tt.style.display='none');
+
+  // Filter
+  let af='all';
+  document.querySelectorAll('#net-filters .btn-filter').forEach(b=>{
+    b.addEventListener('click',()=>{
+      document.querySelectorAll('#net-filters .btn-filter').forEach(x=>x.classList.remove('active'));
+      b.classList.add('active'); af=b.dataset.f;
+      node.selectAll('circle')
+        .attr('fill-opacity',nd=>af==='all'?.15:nd.g===af?.25:.04)
+        .attr('stroke-opacity',nd=>af==='all'?1:nd.g===af?1:.2);
+      link.attr('stroke-opacity',l=>{
+        if(af==='all') return 1;
+        const sg=typeof l.source==='object'?l.source.g:null, tg=typeof l.target==='object'?l.target.g:null;
+        return sg===af||tg===af?1:.05;
+      });
+    });
+  });
+
+  // Legend
+  const leg=document.getElementById('net-legend');
+  Object.entries(CNAME).forEach(([g,n])=>{
+    const d=document.createElement('div'); d.className='leg';
+    d.innerHTML=`<div class="leg-dot" style="background:${CMAP[g]};opacity:.7"></div>${n}`;
+    leg.appendChild(d);
+  });
+
+  simRef.on('tick',()=>{
+    link.attr('x1',d=>d.source.x).attr('y1',d=>d.source.y).attr('x2',d=>d.target.x).attr('y2',d=>d.target.y);
+    node.attr('transform',d=>`translate(${Math.max(d.r,Math.min(W-d.r,d.x))},${Math.max(d.r,Math.min(H-d.r,d.y))})`);
+  });
+}
+
+/* ═══════════════════════════════════════════════════════
+   TIMELINE
+═══════════════════════════════════════════════════════ */
+function buildTimeline() {
+  const track = document.getElementById('tl-track');
+  const asvg  = document.getElementById('tl-arrows');
+  const AY = 220, TW = 1700;
+  asvg.setAttribute('viewBox',`0 0 ${TW} 460`);
+  asvg.style.cssText = `width:${TW}px;height:460px;`;
+
+  PHASES.forEach(p=>{
+    const d=document.createElement('div');
+    d.className='tl-band';
+    d.style.cssText=`left:${p.x}px;width:${p.w}px;background:${p.bg}`;
+    const s=document.createElement('span'); s.className='tl-band-label'; s.textContent=p.lbl;
+    d.appendChild(s); track.insertBefore(d,asvg);
+  });
+
+  const ax=document.createElement('div'); ax.className='tl-axis'; track.insertBefore(ax,asvg);
+  [{y:1986,x:80},{y:2018,x:260},{y:2020,x:440},{y:2022,x:570},{y:2023,x:800},{y:2024,x:1000},{y:2025,x:1220}].forEach(({y,x})=>{
+    const l=document.createElement('div'); l.className='tl-year'; l.textContent=y; l.style.left=x+'px'; track.insertBefore(l,asvg);
+  });
+
+  EVENTS.forEach(ev=>{
+    const wrap=document.createElement('div');
+    wrap.className=`tl-ev ${ev.c} ${ev.up?'above':'below'}`;
+    wrap.style.cssText=`left:${ev.x}px;top:${AY}px`;
+    const stem=document.createElement('div'); stem.className='tl-stem';
+    const dot=document.createElement('div');   dot.className='tl-dot';
+    const card=document.createElement('div');  card.className='tl-card';
+    card.innerHTML=`<div class="tc-date">${ev.yr}</div><div class="tc-title">${ev.title}</div><span class="tc-badge">${ev.cat}</span><div class="tc-hint">↗ Click to expand</div>`;
+    card.addEventListener('click',()=>openModal(ev));
+    wrap.appendChild(stem); wrap.appendChild(dot); wrap.appendChild(card);
+    track.insertBefore(wrap,asvg);
+  });
+
+  // Causality arrows
+  const pairs=[['e4','e7'],['e6','e7'],['e8','e10'],['e9','e11'],['e13','e17'],['e14','e15'],['e14','e16'],['e15','e17']];
+  let h='<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M2 2L8 5L2 8" fill="none" stroke="#F1C222" stroke-width="1.5" stroke-linecap="round"/></marker></defs>';
+  pairs.forEach(([a,b])=>{
+    const ea=EVENTS.find(e=>e.id===a), eb=EVENTS.find(e=>e.id===b); if(!ea||!eb) return;
+    const cy=ea.up?AY-70:AY+70;
+    h+=`<path d="M${ea.x} ${AY} C${ea.x} ${cy} ${eb.x} ${cy} ${eb.x} ${AY}" fill="none" stroke="rgba(241,194,34,.4)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#ah)"/>`;
+  });
+  asvg.innerHTML=h;
+
+  // Build category filter buttons
+  const cats=['all','Military','Intelligence','Political','Economic','Crisis','Legal / Constitutional','Diplomatic'];
+  const catkeymap={'Military':'c-mil','Intelligence':'c-int','Political':'c-pol','Economic':'c-eco','Crisis':'c-cri','Legal / Constitutional':'c-leg','Diplomatic':'c-dip'};
+  const cont=document.getElementById('tl-filters');
+  cats.forEach(c=>{
+    const b=document.createElement('button'); b.className='btn-filter'+(c==='all'?' active':'');
+    b.textContent=c==='all'?'All Events':c; b.dataset.cat=c;
+    b.addEventListener('click',()=>{
+      document.querySelectorAll('#tl-filters .btn-filter').forEach(x=>x.classList.remove('active'));
+      b.classList.add('active');
+      document.querySelectorAll('.tl-card').forEach(card=>{
+        const ev=card.closest('.tl-ev'); if(!ev) return;
+        const cls=catkeymap[c];
+        card.classList.toggle('hidden', c!=='all' && !ev.classList.contains(cls));
+      });
+    });
+    cont.appendChild(b);
+  });
+
+  // Drag scroll
+  const scroll=document.getElementById('tl-scroll');
+  let drag=false,sx=0,sl=0;
+  scroll.addEventListener('mousedown',e=>{drag=true;sx=e.pageX-scroll.offsetLeft;sl=scroll.scrollLeft});
+  scroll.addEventListener('mouseleave',()=>drag=false);
+  scroll.addEventListener('mouseup',()=>drag=false);
+  scroll.addEventListener('mousemove',e=>{if(!drag)return;e.preventDefault();scroll.scrollLeft=sl-(e.pageX-scroll.offsetLeft-sx)*1.2});
+}
+
+/* ═══════════════════════════════════════════════════════
+   MODAL
+═══════════════════════════════════════════════════════ */
+function openModal(ev) {
+  const col = CC[ev.c] || '#620d3c';
+  document.getElementById('m-cat').textContent  = ev.cat; document.getElementById('m-cat').style.color = col;
+  document.getElementById('m-date').textContent = ev.yr;
+  document.getElementById('m-title').textContent= ev.title;
+  document.getElementById('m-desc').textContent = ev.desc;
+  document.getElementById('m-sig').textContent  = ev.sig;
+  document.getElementById('m-src').textContent  = ev.src;
+  document.getElementById('modal').classList.add('open');
+}
+function closeModal() { document.getElementById('modal').classList.remove('open'); }
+document.getElementById('modal').addEventListener('click', e=>{if(e.target===e.currentTarget)closeModal();});
+
+/* ═══════════════════════════════════════════════════════
+   ARCHITECTURE SVG
+═══════════════════════════════════════════════════════ */
+function buildArch() {
+  const svg = document.getElementById('arch-svg');
+  const tier = { core:'#620d3c', dir:'#1e3a8a', inf:'#14532d', cont:'#78350f', ext:'#555' };
+  const nodes = [
+    {id:'coas',lbl:'CDF / Field Marshal Munir',t:'core',x:295,y:24,w:210,h:42},
+    {id:'ghq',lbl:'GHQ / Army',t:'dir',x:55,y:118,w:120,h:36},
+    {id:'isi',lbl:'ISI',t:'dir',x:190,y:118,w:72,h:36},
+    {id:'corps',lbl:'Corps Cmds (9)',t:'dir',x:278,y:118,w:120,h:36},
+    {id:'pm',lbl:"PM's Office",t:'inf',x:48,y:210,w:108,h:34},
+    {id:'ecp',lbl:'ECP',t:'cont',x:170,y:210,w:68,h:34},
+    {id:'court',lbl:'FCC / Judiciary',t:'cont',x:252,y:210,w:118,h:34},
+    {id:'media',lbl:'Media / PEMRA',t:'cont',x:384,y:210,w:115,h:34},
+    {id:'pti',lbl:'PTI / Opposition',t:'ext',x:85,y:302,w:130,h:34},
+    {id:'intl',lbl:'International',t:'ext',x:230,y:302,w:110,h:34},
+  ];
+  const edges=[['coas','ghq'],['coas','isi'],['coas','corps'],['ghq','pm'],['isi','ecp'],['ghq','court'],['ghq','media'],['pm','pti'],['pm','intl']];
+
+  let h='';
+  edges.forEach(([a,b])=>{
+    const na=nodes.find(n=>n.id===a), nb=nodes.find(n=>n.id===b); if(!na||!nb) return;
+    h+=`<line x1="${na.x+na.w/2}" y1="${na.y+na.h}" x2="${nb.x+nb.w/2}" y2="${nb.y}" stroke="#e2e2e2" stroke-width="1" stroke-dasharray="3 3"/>`;
+  });
+
+  nodes.forEach(n=>{
+    const fill=tier[n.t];
+    h+=`<g class="an-wrap" onclick="selectArch('${n.id}')">
+      <rect class="ar" x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="2" fill="${fill}" opacity=".85"/>
+      <text class="at" x="${n.x+n.w/2}" y="${n.y+n.h/2}" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="10" font-weight="400">${n.lbl}</text>
+    </g>`;
+  });
+
+  const leg=[{t:'core',l:'CDF (supreme)'},{t:'dir',l:'Direct command'},{t:'inf',l:'Strong influence'},{t:'cont',l:'Contested'},{t:'ext',l:'External/suppressed'}];
+  leg.forEach((li,i)=>{
+    h+=`<rect x="${8+i*152}" y="354" width="9" height="9" rx="1" fill="${tier[li.t]}" opacity=".8"/>`;
+    h+=`<text x="${22+i*152}" y="362" font-size="9" fill="#888">${li.l}</text>`;
+  });
+
+  svg.innerHTML=h;
+}
+
+function selectArch(id) {
+  document.querySelectorAll('.an-wrap').forEach(w=>w.classList.remove('sel'));
+  document.querySelector(`.an-wrap[onclick*="'${id}'"]`)?.classList.add('sel');
+  const d=ARCH_DATA[id]; if(!d) return;
+  const p=document.getElementById('arch-panel');
+  p.innerHTML=`<div class="ap-cat">${d.cat}</div>
+    <div class="ap-name">${d.name}</div><div class="ap-sub">${d.sub}</div>
+    <div class="ap-rule"></div>
+    <div class="ap-meter-row"><span>Military Influence</span><span style="color:var(--maroon)">${d.inf}%</span></div>
+    <div class="ap-bar"><div class="ap-fill" style="width:0" data-pct="${d.inf}"></div></div>
+    <ul class="ap-facts">${d.facts.map(f=>`<li>${f}</li>`).join('')}</ul>
+    <div class="ap-note">${d.note}</div>`;
+  setTimeout(()=>{const f=p.querySelector('.ap-fill');if(f)f.style.width=f.dataset.pct+'%';},80);
+}
+
+/* ═══════════════════════════════════════════════════════
+   MOMENTS GRID
+═══════════════════════════════════════════════════════ */
+function buildMoments() {
+  const g = document.getElementById('moments-grid');
+  MOMENTS.forEach(m=>{
+    const col=CC[m.cat]||'#620d3c';
+    const card=document.createElement('div'); card.className='moment';
+    card.innerHTML=`<div class="m-bg-yr">${m.yr}</div>
+      <span class="m-badge" style="color:${col};border-color:${col}20;background:${col}06">${m.ctl}</span>
+      <div class="m-title">${m.title}</div>
+      <div class="m-stat">${m.stat}</div>
+      <div class="m-cta">Read full analysis →</div>`;
+    card.addEventListener('click',()=>{const ev=EVENTS.find(e=>e.id===m.evId);if(ev)openModal(ev);});
+    g.appendChild(card);
+  });
+}
+
+/* ═══════════════════════════════════════════════════════
+   SOURCES GRID
+═══════════════════════════════════════════════════════ */
+function buildSources(f='all') {
+  const g=document.getElementById('src-grid'); g.innerHTML='';
+  document.querySelectorAll('#src-filters .btn-filter').forEach(b=>b.classList.toggle('active',b.dataset.src===f));
+  const tl={pak:'Pakistan Media',intl:'International',acad:'Academic / Think Tank'};
+  const tc={pak:'b-pak',intl:'b-intl',acad:'b-acad'};
+  SOURCES.filter(s=>f==='all'||s.t===f).forEach(s=>{
+    const card=document.createElement('div'); card.className='src-card';
+    const dots=Array.from({length:5},(_,i)=>`<div class="cd ${i<s.c?'on':''}"></div>`).join('');
+    card.innerHTML=`<span class="src-badge ${tc[s.t]}">${tl[s.t]}</span><div class="src-name">${s.n}</div><div class="src-cov">${s.cov}</div><div class="src-conf"><span>Confidence</span><div class="cdots">${dots}</div></div>`;
+    g.appendChild(card);
+  });
+}
+document.querySelectorAll('#src-filters .btn-filter').forEach(b=>b.addEventListener('click',()=>buildSources(b.dataset.src)));
+
+/* ═══════════════════════════════════════════════════════
+   NAV ACTIVE STATE
+═══════════════════════════════════════════════════════ */
+const navObs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('.nav-a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))});
+},{threshold:.25,rootMargin:'-52px 0px 0px 0px'});
+document.querySelectorAll('section[id]').forEach(s=>navObs.observe(s));
+
+/* ═══════════════════════════════════════════════════════
+   NETWORK LAZY INIT
+═══════════════════════════════════════════════════════ */
+new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)buildNetwork();})},{threshold:.05}).observe(document.getElementById('network'));
+
+/* ═══════════════════════════════════════════════════════
+   INIT
+═══════════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded', ()=>{
+  buildTimeline();
+  buildArch();
+  buildMoments();
+  buildSources();
+});
+</script>
+</body>
+</html>
